@@ -1,5 +1,3 @@
-# Building 3ds max CMake projects.
-
 Following guide will show, how to use CMake to create and build a 3ds max project.\
 A variables in this document are presented with `${}` braces.\
 For example: `platform_type = ${platform}` will mean `platform_type = x64`, just like in CMake.\
