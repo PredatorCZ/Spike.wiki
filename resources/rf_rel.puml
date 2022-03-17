@@ -1,6 +1,13 @@
 @startuml rf_rel
 skinparam backgroundColor transparent
-skinparam monochrome reverse
+skinparam DefaultFontColor #d3d6da
+skinparam PackageBorderColor #575b68
+skinparam ObjectBorderColor #575b68
+skinparam ObjectBackgroundColor #24262d
+skinparam CircledCharacterFontColor MidnightBlue
+skinparam ClassBackgroundColor #24262d
+skinparam ClassBorderColor #575b68
+skinparam ArrowColor #d3d6da
 
 title Reflector Relations
 class MyClass {

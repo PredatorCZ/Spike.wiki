@@ -1,6 +1,11 @@
 @startuml ref_bwd
 skinparam backgroundColor transparent
-skinparam monochrome reverse
+skinparam DefaultFontColor #d3d6da
+skinparam PackageBorderColor #575b68
+skinparam ObjectBorderColor #575b68
+skinparam ObjectBackgroundColor #24262d
+skinparam NoteBackgroundColor #24262d
+
 
 title Basic workflow diagram v2
 package Header <<Frame>> {
@@ -32,7 +37,7 @@ package "Source Unit" <<Frame>> {
     object "REFLECT(...)" as BITREFLECT
     BITREFLECT : CLASS(class name declaration)
     BITREFLECT : ---
-    BITREFLECT : BITMEMBER(...) and/or 
+    BITREFLECT : BITMEMBER(...) and/or
     BITREFLECT : BITMEMBERNAME(...)
     BITREFLECT : .
     BITREFLECT : .
