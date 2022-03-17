@@ -1,0 +1,43 @@
+@startuml spex_sio_zio
+skinparam backgroundColor transparent
+skinparam monochrome reverse
+
+folder "\~/archives/" as arcs {
+    frame "archive0.arc" as arc0 {
+        label "data/models/model0.mod\ndata/models/model1.mod\
+\ndata/textures/texture0_cl.tex\ndata/textures/texture0_nm.tex\
+\ndata/textures/texture0_sm.tex\ndata/materials/material0.mat"
+    }
+
+    frame "archive1.arc" as arc1 {
+        label "data/models/model2.mod\ndata/models/model3.mod\
+\ndata/textures/texture1_cl.tex\ndata/textures/texture1_nm.tex\
+\ndata/textures/texture1_sm.tex\ndata/materials/material1.mat"
+    }
+    arc0 -[hidden]- arc1
+}
+
+folder "\~/archives/" as oarcs {
+    frame "archive0.zip" as zip0 {
+        label "data/models/model0.mod\ndata/models/model1.mod\
+\ndata/textures/texture0_cl.tex\ndata/textures/texture0_nm.tex\
+\ndata/textures/texture0_sm.tex\ndata/materials/material0.mat" as _lbl00
+    }
+
+    frame "archive1.zip" as zip1 {
+        label "data/models/model2.mod\ndata/models/model3.mod\
+\ndata/textures/texture1_cl.tex\ndata/textures/texture1_nm.tex\
+\ndata/textures/texture1_sm.tex\ndata/materials/material1.mat" as _lbl01
+    }
+
+    zip0 -[hidden]- zip1
+}
+
+node Spike
+component "arc_extract.1.spk" as module
+Spike --# module
+
+arcs -> Spike
+Spike -> oarcs
+
+@enduml

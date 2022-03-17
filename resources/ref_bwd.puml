@@ -1,4 +1,7 @@
 @startuml ref_bwd
+skinparam backgroundColor transparent
+skinparam monochrome reverse
+
 title Basic workflow diagram v2
 package Header <<Frame>> {
     object "MAKE_ENUM(...)" as RCE

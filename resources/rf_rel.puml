@@ -1,4 +1,7 @@
 @startuml rf_rel
+skinparam backgroundColor transparent
+skinparam monochrome reverse
+
 title Reflector Relations
 class MyClass {
     A normal class
