@@ -1,5 +1,6 @@
 @startuml rf_rel
-!include style_dark.puml
+!define incpath https://raw.github.com/wiki/PredatorCZ/PreCore/resources
+!include incpath/style_dark.puml
 
 title Reflector Relations
 class MyClass {

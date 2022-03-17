@@ -1,5 +1,6 @@
 @startuml ref_bwd
-!include style_dark.puml
+!define incpath https://raw.github.com/wiki/PredatorCZ/PreCore/resources
+!include incpath/style_dark.puml
 
 title Basic workflow diagram v2
 package Header <<Frame>> {
