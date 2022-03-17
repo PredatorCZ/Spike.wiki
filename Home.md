@@ -4,4 +4,4 @@ Welcome to the PreCore wiki!
 
 ## [RTTI/RTTR (Run Time Type Introspection/Reflection)](https://github.com/PredatorCZ/PreCore/wiki/RTTI-&-RTTR-(Run-Time-Type-Introspection-&-Reflection))
 
-## [Common](void)
+## [Common](https://github.com/PredatorCZ/PreCore/wiki/Common)
