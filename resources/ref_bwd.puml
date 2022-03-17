@@ -1,11 +1,5 @@
 @startuml ref_bwd
-skinparam backgroundColor transparent
-skinparam DefaultFontColor #d3d6da
-skinparam PackageBorderColor #575b68
-skinparam ObjectBorderColor #575b68
-skinparam ObjectBackgroundColor #24262d
-skinparam NoteBackgroundColor #24262d
-
+!include style_dark.puml
 
 title Basic workflow diagram v2
 package Header <<Frame>> {
