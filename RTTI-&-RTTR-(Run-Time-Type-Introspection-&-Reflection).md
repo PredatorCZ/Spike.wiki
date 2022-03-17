@@ -4,9 +4,9 @@
 Reflector allows simple class reflection and de/serialization.\
 It also allows to fully reflect enumerations.
 
-![Reflector Basic Workflow Diagram](http://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.github.com/predatorcz/precore/master/doc/ref_bwd.puml)
+![Reflector Basic Workflow Diagram](http://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.github.com/wiki/PredatorCZ/PreCore/resources/ref_bwd.puml)
 
-![Reflector Relations](http://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.github.com/predatorcz/precore/master/doc/rf_rel.puml)
+![Reflector Relations](http://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.github.com/wiki/PredatorCZ/PreCore/resources/rf_rel.puml)
 
 **Strengths:**
 
