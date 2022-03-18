@@ -9,4 +9,10 @@ skinparam ClassBackgroundColor #24262d
 skinparam ClassBorderColor #575b68
 skinparam ArrowColor #d3d6da
 skinparam NoteBackgroundColor #24262d
+skinparam NodeBackgroundColor #24262d
+skinparam NodeBorderColor #575b68
+skinparam ComponentBackgroundColor #24262d
+skinparam ComponentBorderColor #575b68
+skinparam FileBackgroundColor #24262d
+skinparam FileBorderColor #575b68
 @enduml

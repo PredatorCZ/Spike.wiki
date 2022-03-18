@@ -1,6 +1,6 @@
 @startuml spex_zio_sio_folders
-skinparam backgroundColor transparent
-skinparam monochrome reverse
+!define incpath https://raw.github.com/wiki/PredatorCZ/PreCore/resources
+!include incpath/style_dark.puml
 
 frame "\~/archives.zip" as arcs {
     frame "archive0.arc" as arc0 {
