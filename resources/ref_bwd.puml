@@ -3,7 +3,8 @@
 !include incpath/style_dark.puml
 
 title Basic workflow diagram v2
-package Header <<Frame>> {
+
+package Header as PH <<Frame>>  {
     object "MAKE_ENUM(...)" as RCE
     RCE : ENUM(enum name) or
     RCE : ENUMSCOPE(enum declaration, enum name)
@@ -15,8 +16,7 @@ package Header <<Frame>> {
     RCE : .
 }
 
-
-package "Source Unit" <<Frame>> {
+package "Source Unit" as PSU <<Frame>>  {
     object "REFLECT(...)" as REFLECT
     REFLECT : CLASS(class name declaration)
     REFLECT : ---
@@ -24,7 +24,7 @@ package "Source Unit" <<Frame>> {
     REFLECT : .
     REFLECT : .
     REFLECT : .
-    note top of REFLECT
+    note bottom of REFLECT
         A macro for creating
         reflection definition
     end note
@@ -37,7 +37,7 @@ package "Source Unit" <<Frame>> {
     BITREFLECT : .
     BITREFLECT : .
     BITREFLECT : .
-    note top of BITREFLECT
+    note bottom of BITREFLECT
         A macro for creating
         bitfield reflection definition
     end note
@@ -55,18 +55,9 @@ package "Source Unit" <<Frame>> {
         defined enums
     end note
 
-    node "Single call function" as SCF {
-        object "RegisterReflectedTypes<...>()" as REFLECTOR_REGISTER
-        REFLECTOR_REGISTER : classes and enums
-    }
-    note bottom of REFLECTOR_REGISTER
-        A class factory for adding
-        reflected classes and
-        enums into global registry
-    end note
-
     REFLECT -[hidden]left- BITREFLECT
-    BITREFLECT -[hidden]down- ENUREFLECT
-    ENUREFLECT -[hidden]left- SCF
+    BITREFLECT -[hidden]left- ENUREFLECT
 }
+
+PH -[hidden]- PSU
 @enduml
