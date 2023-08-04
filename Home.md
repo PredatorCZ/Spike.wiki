@@ -1,9 +1,9 @@
-Welcome to the PreCore wiki!
+Welcome to the Spike wiki!
 
-# Modules
+# Index
 
-## [Spike](https://github.com/PredatorCZ/PreCore/wiki/Spike)
+## [Spike Foundation Overview](https://github.com/PredatorCZ/Spike/wiki/Spike)
 
-## [RTTI/RTTR (Run Time Type Introspection/Reflection)](https://github.com/PredatorCZ/PreCore/wiki/RTTI-&-RTTR-(Run-Time-Type-Introspection-&-Reflection))
+## [Static Reflection](https://github.com/PredatorCZ/Spike/wiki/RTTI-&-RTTR-(Run-Time-Type-Introspection-&-Reflection))
 
-## [Common](https://github.com/PredatorCZ/PreCore/wiki/Common)
+## [Common (obsolete)](https://github.com/PredatorCZ/Spike/wiki/Common)
