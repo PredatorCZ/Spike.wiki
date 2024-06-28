@@ -117,11 +117,11 @@ modules in the same folder or in subfolders, spike will always load `arc_extract
 
 Spike can be used under following modes.
 
-### [Extraction of files](https://github.com/PredatorCZ/PreCore/wiki/Spike---Extracting-Mode)
+### [Extraction of files](https://github.com/PredatorCZ/Spike/wiki/Spike---Extracting-Mode)
 
-### [File conversion](https://github.com/PredatorCZ/PreCore/wiki/Spike---Conversion-Mode)
+### [File conversion](https://github.com/PredatorCZ/Spike/wiki/Spike---Conversion-Mode)
 
-### [Packing/Repacking of files](https://github.com/PredatorCZ/PreCore/wiki/Spike---Pack-Mode)
+### [Packing/Repacking of files](https://github.com/PredatorCZ/Spike/wiki/Spike---Pack-Mode)
 
 ## API
 

@@ -18,7 +18,7 @@ Another example command that does the same thing as the one above `spike_alias a
 
 As a result, Spike will generate folder structure in `~/archives/` folder and extracts all files from `.arc` archives into it.
 
-![diagram](http://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.github.com/wiki/PredatorCZ/PreCore/resources/spex_sio_sio.puml)
+![diagram](http://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.github.com/wiki/PredatorCZ/Spike/resources/spex_sio_sio.puml)
 
 ### Input files, output ZIP archive
 
@@ -28,7 +28,7 @@ This option is turned on (true) by default.
 
 Following diagram shows example, where we're providing folder the same way as the example above, but instead of making folder structure and extracting files to it, Spike makes zip archives right next to arc files.
 
-![diagram](http://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.github.com/wiki/PredatorCZ/PreCore/resources/spex_sio_zio.puml)
+![diagram](http://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.github.com/wiki/PredatorCZ/Spike/resources/spex_sio_zio.puml)
 
 ### Input ZIP archive, output files
 
@@ -38,7 +38,7 @@ Example command `spike_alias arc_extract ~/archives.zip`
 
 As a result, Spike will generate folder structure in `~/` folder and extracts all files from `.arc` archives within zip into it.
 
-![diagram](http://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.github.com/wiki/PredatorCZ/PreCore/resources/spex_zio_sio.puml)
+![diagram](http://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.github.com/wiki/PredatorCZ/Spike/resources/spex_zio_sio.puml)
 
 #### Folder per archive option
 
@@ -48,7 +48,7 @@ With this option, Spike will make folders named after each `.arc` archive and ex
 
 So files from `archive0.arc` will be extracted into `~/archive0/` folder, `archive1.arc` into `~/archive1/` and so on.
 
-![diagram](http://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.github.com/wiki/PredatorCZ/PreCore/resources/spex_zio_sio_folders.puml)
+![diagram](http://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.github.com/wiki/PredatorCZ/Spike/resources/spex_zio_sio_folders.puml)
 
 ### Input ZIP archive, output ZIP archive
 
@@ -62,7 +62,7 @@ Example command `spike_alias arc_extract ~/archives.zip`
 
 As a result, Spike will create single zip file `~/archives_out.zip` and extracts all files from `.arc` archives into it.
 
-![diagram](http://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.github.com/wiki/PredatorCZ/PreCore/resources/spex_zio_zio.puml)
+![diagram](http://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.github.com/wiki/PredatorCZ/Spike/resources/spex_zio_zio.puml)
 
 #### Folder per archive option
 
@@ -72,4 +72,4 @@ With this option, Spike will make folders inside output zip named after each `.a
 
 So files from `archive0.arc` will be extracted into `archive0/` folder, `archive1.arc` into `archive1/` and so on. All within single zip archive.
 
-![diagram](http://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.github.com/wiki/PredatorCZ/PreCore/resources/spex_zio_zio_folders.puml)
+![diagram](http://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.github.com/wiki/PredatorCZ/Spike/resources/spex_zio_zio_folders.puml)

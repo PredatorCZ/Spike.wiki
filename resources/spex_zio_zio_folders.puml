@@ -1,5 +1,5 @@
 @startuml spex_zio_zio_folders
-!define incpath https://raw.github.com/wiki/PredatorCZ/PreCore/resources
+!define incpath https://raw.github.com/wiki/PredatorCZ/Spike/resources
 !include incpath/style_dark.puml
 
 frame "archives.zip" as arcs {
