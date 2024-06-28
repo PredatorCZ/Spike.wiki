@@ -29,4 +29,5 @@ For example:
 
 This will process each group from `char0` and `char1` folders, loads `glb` file, merges provieded `ani` and produces output `_out.glb` in each folder.
 
-NOTE: All paths within `json` must be relative to where `json` file resides.
+> [!IMPORTANT]
+> All paths within `json` must be relative to where `json` file resides.
